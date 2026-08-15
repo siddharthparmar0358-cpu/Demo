@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Siddharth 😒 | My Playlist</title>
+
+
+  <!-- Google Fonts -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@400;500;600;700&family=Pacifico&display=swap"
+    rel="stylesheet"
+  >
+
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+</head>
+
+
+<body>
+
+
+  <!-- Floating background lights -->
+
+  <div class="bg-glow glow-one"></div>
+  <div class="bg-glow glow-two"></div>
+  <div class="bg-glow glow-three"></div>
+
+
+  <main class="page">
+
+
+    <!-- HEADER -->
+
+    <header>
+
+      <button
+        class="circle-btn"
+        onclick="window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        })"
+      >
+        ←
+      </button>
+
+
+      <div class="logo">
+        my little playlist
+      </div>
+
+
+      <div class="heart">
+        ♡
+      </div>
+
+    </header>
+
+
+
+    <!-- INTRO -->
+
+    <section class="intro">
+
+      <div class="name">
+        Siddharth 😒
+      </div>
+
+
+      <p class="intro-line">
+        For the songs I can't explain,<br>
+        and the feelings I can't say.
+      </p>
+
+
+      <button
+        class="intro-btn"
+        id="introPlay"
+      >
+        ♥ &nbsp; PRESS PLAY
+      </button>
+
+
+      <h1>
+        These songs<br>
+        say what I don't.
+      </h1>
+
+
+      <p class="subtitle">
+        Some songs are just songs.<br>
+        Some carry a whole story.
+      </p>
+
+    </section>
+
+
+
+    <!-- MUSIC PLAYER -->
+
+    <section class="player glass-box">
+
+
+      <div class="cover">
+
+        <div class="vinyl">
+          ♫
+        </div>
+
+      </div>
+
+
+      <div class="song-info">
+
+        <h2 id="songTitle">
+          Zara Sa
+        </h2>
+
+
+        <p id="songArtist">
+          Jannat ♡
+        </p>
+
+
+        <input
+          type="range"
+          id="progress"
+          min="0"
+          max="100"
+          value="0"
+        >
+
+
+        <div class="time">
+
+          <span id="currentTime">
+            0:00
+          </span>
+
+          <span id="duration">
+            0:00
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <button
+        class="play-btn"
+        id="playBtn"
+      >
+        ▶
+      </button>
+
+    </section>
+
+
+
+    <!-- CONTROLS -->
+
+    <div class="controls">
+
+      <button id="previousBtn">
+        ⏮
+      </button>
+
+
+      <button
+        class="main-control"
+        id="controlBtn"
+      >
+        ▶
+      </button>
+
+
+      <button id="nextBtn">
+        ⏭
+      </button>
+
+    </div>
+
+
+
+    <!-- PERSONAL MESSAGE -->
+
+    <section class="message">
+
+      <p>
+        I'll probably replay these<br>
+        until the memories stop hurting.
+      </p>
+
+
+      <span>
+        — Siddharth ♡
+      </span>
+
+    </section>
+
+
+
+    <!-- PLAYLIST TITLE -->
+
+    <section class="up-next">
+
+      <small>
+        UP NEXT ↓
+      </small>
+
+
+      <h3>
+        Songs that hit different<br>
+        when it's late at night.
+      </h3>
+
+    </section>
+
+
+
+    <!-- PLAYLIST -->
+
+    <section
+      id="playlist"
+      class="playlist"
+    ></section>
+
+
+
+    <!-- COMMENTS -->
+
+    <section class="comments">
+
+      <div class="comment-title">
+
+        <small>
+          LEAVE A LITTLE MESSAGE
+        </small>
+
+
+        <h2>
+          Say anything.<br>
+          You can stay anonymous.
+        </h2>
+
+      </div>
+
+
+      <div class="comment-box glass-box">
+
+        <textarea
+          id="commentInput"
+          maxlength="300"
+          placeholder="Write something... ♡"
+        ></textarea>
+
+
+        <div class="comment-bottom">
+
+          <span id="charCount">
+            0 / 300
+          </span>
+
+
+          <button id="commentBtn">
+            POST ANONYMOUSLY →
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <div
+        id="commentsList"
+        class="comments-list"
+      ></div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+      made with ♡ by Siddharth
+    </footer>
+
+
+  </main>
+
+
+
+  <!-- AUDIO -->
+
+  <audio
+    id="audio"
+    preload="metadata"
+  ></audio>
+
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
